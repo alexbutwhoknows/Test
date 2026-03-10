@@ -1,0 +1,28 @@
+.marginalia {
+  position: fixed;
+  left: 1rem;
+  top: 0;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 2rem 0;
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  font-size: 0.65rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  z-index: 100;
+  mix-blend-mode: overlay;
+}
+
+.marginalia span {
+  display: block;
+}
+
+@media (max-width: 768px) {
+  .marginalia {
+    left: 0.5rem;
+    font-size: 0.5rem;
+  }
+}
