@@ -21,6 +21,36 @@
   transform: scale(1.05);
 }
 
+.play-btn-wrap {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.play-btn {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: rgba(26, 11, 31, 0.75);
+  border: 3px solid var(--burn-white);
+  color: var(--burn-white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transform: scale(0.75);
+  transition: opacity 0.2s ease, transform 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.video-item:hover .play-btn {
+  opacity: 1;
+  transform: scale(1);
+}
+
 .video-meta {
   position: absolute;
   top: 0;
