@@ -49,7 +49,7 @@ const TRANSMISSIONS = [
 export default function VideoGrid() {
   return (
     <section className="video-section">
-      <h2 className="grid-header">Latest Transmissions</h2>
+      <h2 className="grid-header">Latest Uploads</h2>
       <div className="video-grid">
         {TRANSMISSIONS.map((item) => (
           <VideoItem key={item.episode} {...item} />

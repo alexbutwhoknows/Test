@@ -1,6 +1,6 @@
 import './Footer.css';
 
-const SOCIAL_LINKS = ['YouTube', 'Instagram', 'SoundCloud'];
+const SOCIAL_LINKS = ['YouTube', 'Instagram', 'TikTok'];
 
 export default function Footer() {
   return (
